@@ -2,7 +2,7 @@
 
 Single-hook lift rigging calculator: 2, 3 or 4 legs; chain, wire rope (IWRC) or soft slings; direct, choke or basket hitch; Crosby and Green Pin shackles. Works fully offline once loaded.
 
-**Live app:** https://navarch1505.github.io/lift-rigging-calculator/
+**Live app:** https://navarch1505.github.io/Lift-Rigging-Calculator/
 
 ## Two ways to use it
 
